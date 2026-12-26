@@ -1,3 +1,101 @@
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: kubecolor
+  binnames:
+    - kubecolor
+  visiblename: kubecolor
+  version: 0.0.20
+  origversion: 0.0.20-2
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - ssgelm@debian.org
+  categories:
+    - misc
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: kubecolor
+  binnames:
+    - kubecolor
+  visiblename: kubecolor
+  version: 0.0.9
+  origversion: 0.0.9-2
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - ssgelm@debian.org
+  categories:
+    - golang
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: kubecolor
+  binnames:
+    - kubecolor
+  visiblename: kubecolor
+  version: 0.0.20
+  origversion: 0.0.20-2
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - ssgelm@debian.org
+  categories:
+    - golang
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: kubecolor
+  binnames:
+    - kubecolor
+  visiblename: kubecolor
+  version: 0.0.20
+  origversion: 0.0.20-2
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - ssgelm@debian.org
+  categories:
+    - misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: kubecolor
+  binnames:
+    - kubecolor
+  visiblename: kubecolor
+  version: 0.0.20
+  origversion: 0.0.20-2
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - ssgelm@debian.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: kubecolor
+  binnames:
+    - kubecolor
+  visiblename: kubecolor
+  version: 0.0.20
+  origversion: 0.0.20-2
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - ssgelm@debian.org
+  categories:
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: kubecolor
+  binnames:
+    - kubecolor
+  visiblename: kubecolor
+  version: 0.0.20
+  origversion: 0.0.20-2
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - ssgelm@debian.org
+  categories:
+    - misc
 - repo: aur
   srcname: kubecolor
   binname: kubecolor
@@ -114,20 +212,6 @@
   visiblename: kubecolor
   version: 0.0.9
   origversion: 0.0.9-2
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - ssgelm@debian.org
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: kubecolor
-  binnames:
-    - kubecolor
-  visiblename: kubecolor
-  version: 0.0.20
-  origversion: 0.0.20-2
   status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
@@ -312,90 +396,6 @@
     - ssgelm@debian.org
   categories:
     - misc
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: kubecolor
-  binnames:
-    - kubecolor
-  visiblename: kubecolor
-  version: 0.0.20
-  origversion: 0.0.20-2
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - ssgelm@debian.org
-  categories:
-    - misc
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: kubecolor
-  binnames:
-    - kubecolor
-  visiblename: kubecolor
-  version: 0.0.9
-  origversion: 0.0.9-2
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - ssgelm@debian.org
-  categories:
-    - golang
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: kubecolor
-  binnames:
-    - kubecolor
-  visiblename: kubecolor
-  version: 0.0.20
-  origversion: 0.0.20-2
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - ssgelm@debian.org
-  categories:
-    - golang
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: kubecolor
-  binnames:
-    - kubecolor
-  visiblename: kubecolor
-  version: 0.0.20
-  origversion: 0.0.20-2
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - ssgelm@debian.org
-  categories:
-    - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: kubecolor
-  binnames:
-    - kubecolor
-  visiblename: kubecolor
-  version: 0.0.20
-  origversion: 0.0.20-2
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - ssgelm@debian.org
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: kubecolor
-  binnames:
-    - kubecolor
-  visiblename: kubecolor
-  version: 0.0.20
-  origversion: 0.0.20-2
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - ssgelm@debian.org
-  categories:
-    - misc
 - repo: scoop
   subrepo: main
   binname: kubecolor
@@ -444,20 +444,6 @@
   categories:
     - universe/misc
 - repo: ubuntu_24_04
-  subrepo: noble/universe
-  srcname: kubecolor
-  binnames:
-    - kubecolor
-  visiblename: kubecolor
-  version: 0.0.20
-  origversion: 0.0.20-2build1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - ssgelm@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_24_04
   subrepo: noble-updates/universe
   srcname: kubecolor
   binnames:
@@ -468,6 +454,20 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
+    - ssgelm@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_24_04
+  subrepo: noble/universe
+  srcname: kubecolor
+  binnames:
+    - kubecolor
+  visiblename: kubecolor
+  version: 0.0.20
+  origversion: 0.0.20-2build1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
     - ssgelm@debian.org
   categories:
     - universe/misc
@@ -541,3 +541,27 @@
     - ssgelm@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: kubecolor
+  binname: kubecolor
+  visiblename: kubecolor
+  version: 0.9.0
+  origversion: 0.9.0-1
+  status: newest
+  summary: Colorize your kubectl output
+  maintainers:
+    - nogweii@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: kubecolor-bin
+  binname: kubecolor-bin
+  visiblename: kubecolor-bin
+  version: 0.8.0
+  origversion: 0.8.0-5
+  status: outdated
+  summary: A tool to colorize the output of kubectl commands
+  maintainers:
+    - jonathanio@aur
+  licenses:
+    - MIT
